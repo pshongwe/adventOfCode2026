@@ -61,7 +61,7 @@ def find_location(data: str, target: str) -> Coordinate:
         pivot_columns: list[int] = []
         for column in range(len(variable_names)):
             pivot = next(
-                (row for row in range(pivot_row, len(rows)) if abs(rows[row][column]) > 1e-12),
+                (row for row in range(pivot_row, len(rows)) if abs(rows[row][column]) > 0),
                 None,
             )
             if pivot is None:
